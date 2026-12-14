@@ -41,7 +41,7 @@ author_profile: true
 
    <li>
     How democratic are they? Biased public perceptions about immigrants from authoritarian regimes (with <a href="https://www.marc-helbling.ch/">Marc Helbling</a>, <a href="https://mayantonia.github.io/">Antonia C. May</a>, <a href="https://www.sandramorgenstern.com/">Sandra Morgenstern</a>, <a href="https://conradziller.com/">Conrad Ziller</a>)
-    <br><small>Revise and Resubmit at <i>Journal of Ethnic and Minority Studies</i></small>
+    <br><small>R&R at <i>Journal of Ethnic and Minority Studies</i></small>
     <details>
       <summary><small>Abstract</small></summary>
       <sub>While immigrants from authoritarian regimes report similar levels of democratic values to those of other immigrants and non-immigrants, little is known about how the public perceives their attitudes to democracy. Drawing on theories of symbolic threat, political socialisation, and dual-process theory, we argue that the public relies on simplified cues from an immigrant’s past to form these perceptions. Conducting two vignette studies in Germany with each sample around N=2500, we find that people judge immigrants’ democratic values based on how long they have lived in a democracy, rather than the age at which they migrated. We also show that people with stronger anti-immigrant attitudes are more likely to rely on stereotypes, which can widen the gap between perceived and actual democratic values and reinforce prejudice. However, both anti- and pro-immigration respondents believe that immigrants become more democratic the longer they stay in a democratic destination, showing a shared belief in adaptation.</sub>
