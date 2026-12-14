@@ -10,7 +10,7 @@ author_profile: true
 <ul>
   <li>
     Pre-Migration Contexts and the Ideological Self-Placement of Immigrants
-    <br><small>Conditionally Accepted at <i>European Journal of Political Research</i></small>
+    <br><small><i>European Journal of Political Research</i> (Conditionally Accepted)</small>
     <details>
       <summary><small>Abstract</small></summary>
       <sub>Pre-migration experiences with political regimes differ substantially among immigrants. However, surprisingly little is known about the extent to which these experiences matter in structuring the stance of immigrants. Building on research of new democracies and political socialisation, I argue that (post-)authoritarian as opposed to established democratic socialisation lowers the degree to which positions are identified on abstract ideological issues, but less for specific policy items. Leveraging data from the European Social Survey and V-Dem, I test this argument by studying first-generation immigrants from (former) authoritarian and established democratic regimes, as well as non-immigrants in thirteen European democracies. Employing exact matching as a pre-processing method, I find that immigrants from (post-)authoritarian regimes are less likely to identify their position on abstract ideological issues than non-immigrants, while differences are substantially small for specific policy items, which seems to be driven by lower political abilities and interest. Immigrants from established democracies map similarly to non-immigrants, but not concerning party identification. This study has important implications for the long-lasting effects of authoritarianism, but also for the representation and electoral potential of specific immigrant groups in the host country.</sub>
@@ -38,6 +38,16 @@ author_profile: true
 
 <h3>Working Papers</h3>
 <ul>
+
+   <li>
+    How democratic are they? Biased public perceptions about immigrants from authoritarian regimes (with <a href="https://www.marc-helbling.ch/">Marc Helbling</a>, <a href="https://mayantonia.github.io/">Antonia C. May</a>, <a href="https://www.sandramorgenstern.com/">Sandra Morgenstern</a>, <a href="https://conradziller.com/">Conrad Ziller</a>)
+    <br><small>Revise and Resubmit at Journal of Ethnic and Minority Studies</small>
+    <details>
+      <summary><small>Abstract</small></summary>
+      <sub>While immigrants from authoritarian regimes report similar levels of democratic values to those of other immigrants and non-immigrants, little is known about how the public perceives their attitudes to democracy. Drawing on theories of symbolic threat, political socialisation, and dual-process theory, we argue that the public relies on simplified cues from an immigrant’s past to form these perceptions. Conducting two vignette studies in Germany with each sample around N=2500, we find that people judge immigrants’ democratic values based on how long they have lived in a democracy, rather than the age at which they migrated. We also show that people with stronger anti-immigrant attitudes are more likely to rely on stereotypes, which can widen the gap between perceived and actual democratic values and reinforce prejudice. However, both anti- and pro-immigration respondents believe that immigrants become more democratic the longer they stay in a democratic destination, showing a shared belief in adaptation.</sub>
+    </details>
+  </li>
+  
   <li>
     <a href="https://doi.org/10.31235/osf.io/ynsje_v1">Public support for the reintroduction of national border controls: Evidence from Germany</a> (with <a href="https://lucas-schramm.eu/">Lucas Schramm</a>)
     <br><small>Under Review</small>
@@ -46,14 +56,7 @@ author_profile: true
       <sub>Many citizens simultaneously support border-free travel within the Schengen area and the reintroduction of national border controls. In this paper, we argue that this apparent contradiction can be understood by treating public opinion on borders as conditional, context dependent, and responsive to both institutional knowledge and concrete policy trade-offs. Methodologically, we conduct an original survey in Germany and combine an information provision experiment with a conjoint experiment. The findings show that information modestly increases support for Schengen and reduces support for national border controls, while the reduction of irregular immigration and harmful economic consequences emerge as the most important drivers when evaluating trade-offs of national border controls. The paper contributes to research on borders, European integration, and public opinion by showing that attitudes toward border controls are structured, conditional, and open to informational correction.</sub>
     </details>
   </li>
-  <li>
-    How democratic are they? Biased public perceptions about immigrants from authoritarian regimes (with <a href="https://www.marc-helbling.ch/">Marc Helbling</a>, <a href="https://mayantonia.github.io/">Antonia C. May</a>, <a href="https://www.sandramorgenstern.com/">Sandra Morgenstern</a>, <a href="https://conradziller.com/">Conrad Ziller</a>)
-    <br><small>Under Review</small>
-    <details>
-      <summary><small>Abstract</small></summary>
-      <sub>While immigrants from authoritarian regimes report similar levels of democratic values to those of other immigrants and non-immigrants, little is known about how the public perceives their attitudes to democracy. Drawing on theories of symbolic threat, political socialisation, and dual-process theory, we argue that the public relies on simplified cues from an immigrant’s past to form these perceptions. Conducting two vignette studies in Germany with each sample around N=2500, we find that people judge immigrants’ democratic values based on how long they have lived in a democracy, rather than the age at which they migrated. We also show that people with stronger anti-immigrant attitudes are more likely to rely on stereotypes, which can widen the gap between perceived and actual democratic values and reinforce prejudice. However, both anti- and pro-immigration respondents believe that immigrants become more democratic the longer they stay in a democratic destination, showing a shared belief in adaptation.</sub>
-    </details>
-  </li>
+ 
   <li>
     <a href="https://doi.org/10.31219/osf.io/vyfcm">Lingering Memories of the Past? The Ideological Behaviour of Immigrants Socialised in Authoritarian Regimes</a>
     <details>
