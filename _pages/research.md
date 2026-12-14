@@ -35,8 +35,7 @@ author_profile: true
   </li>
 </ul>
 
-
-<h3>Working Papers</h3>
+<h3>Under Review</h3>
 <ul>
 
    <li>
@@ -56,6 +55,11 @@ author_profile: true
       <sub>Many citizens simultaneously support border-free travel within the Schengen area and the reintroduction of national border controls. In this paper, we argue that this apparent contradiction can be understood by treating public opinion on borders as conditional, context dependent, and responsive to both institutional knowledge and concrete policy trade-offs. Methodologically, we conduct an original survey in Germany and combine an information provision experiment with a conjoint experiment. The findings show that information modestly increases support for Schengen and reduces support for national border controls, while the reduction of irregular immigration and harmful economic consequences emerge as the most important drivers when evaluating trade-offs of national border controls. The paper contributes to research on borders, European integration, and public opinion by showing that attitudes toward border controls are structured, conditional, and open to informational correction.</sub>
     </details>
   </li>
+</ul>
+<h3>Working Papers</h3>
+<ul>
+
+
  
   <li>
     <a href="https://doi.org/10.31219/osf.io/vyfcm">Lingering Memories of the Past? The Ideological Behaviour of Immigrants Socialised in Authoritarian Regimes</a>
