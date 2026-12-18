@@ -10,7 +10,7 @@ author_profile: true
 <ul>
   <li>
     Pre-Migration Contexts and the Ideological Self-Placement of Immigrants
-    <br><small><i>European Journal of Political Research</i> (Conditionally Accepted)</small>
+    <br><small><i>European Journal of Political Research</i> (Accepted)</small>
     <details>
       <summary><small>Abstract</small></summary>
       <sub>Pre-migration experiences with political regimes differ substantially among immigrants. However, surprisingly little is known about the extent to which these experiences matter in structuring the stance of immigrants. Building on research of new democracies and political socialisation, I argue that (post-)authoritarian as opposed to established democratic socialisation lowers the degree to which positions are identified on abstract ideological issues, but less for specific policy items. Leveraging data from the European Social Survey and V-Dem, I test this argument by studying first-generation immigrants from (former) authoritarian and established democratic regimes, as well as non-immigrants in thirteen European democracies. Employing exact matching as a pre-processing method, I find that immigrants from (post-)authoritarian regimes are less likely to identify their position on abstract ideological issues than non-immigrants, while differences are substantially small for specific policy items, which seems to be driven by lower political abilities and interest. Immigrants from established democracies map similarly to non-immigrants, but not concerning party identification. This study has important implications for the long-lasting effects of authoritarianism, but also for the representation and electoral potential of specific immigrant groups in the host country.</sub>
@@ -40,7 +40,7 @@ author_profile: true
 
    <li>
     How democratic are they? Biased public perceptions about immigrants from authoritarian regimes (with <a href="https://www.marc-helbling.ch/">Marc Helbling</a>, <a href="https://mayantonia.github.io/">Antonia C. May</a>, <a href="https://www.sandramorgenstern.com/">Sandra Morgenstern</a>, <a href="https://conradziller.com/">Conrad Ziller</a>)
-    <br><small>R&R at <i>Journal of Ethnic and Minority Studies</i></small>
+    <br><small>R&R at <i>Journal of Ethnic and Migration Studies</i></small>
     <details>
       <summary><small>Abstract</small></summary>
       <sub>While immigrants from authoritarian regimes report similar levels of democratic values to those of other immigrants and non-immigrants, little is known about how the public perceives their attitudes to democracy. Drawing on theories of symbolic threat, political socialisation, and dual-process theory, we argue that the public relies on simplified cues from an immigrant’s past to form these perceptions. Conducting two vignette studies in Germany with each sample around N=2500, we find that people judge immigrants’ democratic values based on how long they have lived in a democracy, rather than the age at which they migrated. We also show that people with stronger anti-immigrant attitudes are more likely to rely on stereotypes, which can widen the gap between perceived and actual democratic values and reinforce prejudice. However, both anti- and pro-immigration respondents believe that immigrants become more democratic the longer they stay in a democratic destination, showing a shared belief in adaptation.</sub>
